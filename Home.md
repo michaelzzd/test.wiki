@@ -1,1 +1,1 @@
-[hello](http://""".com)
+[hello](http://javascript:alert(55).com)
