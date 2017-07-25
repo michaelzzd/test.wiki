@@ -1,1 +1,1 @@
-[hello](https://javascript:alert(55).com"'<>/)
+[hello](&#0x22;https://javascript:alert(55).com"'<>/)
